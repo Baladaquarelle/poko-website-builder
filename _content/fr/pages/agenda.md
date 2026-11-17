@@ -86,7 +86,9 @@ Cette journée est ouverte tant aux personnes qui débutent le yoga et/ou l’aq
 
 PAF : 75€ (mise à disposition du matériel d’aquarelle +15€) - maximum 12 personnes
 
-#### Du samedi 23 au dimanche 25 avril 2027 : Stage aquarelle et bien-être 
+[Je m'inscris à la journée aquarelle et yin yoga du 20 mars 2027](https://docs.google.com/forms/d/e/1FAIpQLSf33BTzq_mXSvfEmNq9-XWMoz96DaOJqbdaRYg-irru_f0bLg/viewform?usp=header)
+
+#### Du vendredi 23 au dimanche 25 avril 2027 : Stage aquarelle et bien-être 
 
 Un weekend en résidentiel, au milieu de la nature, qui allie bien-être et aquarelle, en collaboration avec Helena. 
 
@@ -97,6 +99,8 @@ Un weekend en résidentiel, au milieu de la nature, qui allie bien-être et aqua
 Le prix du stage couvre les prestations pédagogiques, le logement en chambre partagée avec sanitaires en commun et les repas (2 soupers, 2 petits-déjeuners et 2 repas de midi), ainsi que le papier pour l'aquarelle. Vous venez avec votre matériel d'aquarelle (une liste du matériel conseillé vous sera envoyée). 
 
 👥 12 participant·e·s maximum - Le stage est confirmé à partir de 6 personnes inscrites. 
+
+[Je m'inscris au stage aquarelle et bien-être du 23 au 25 avril 2027](https://forms.gle/Td24MF3UFgKe94k77)
 
 {% image src="/_images/autres-opportunites.webp" %}
 
