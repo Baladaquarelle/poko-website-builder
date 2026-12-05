@@ -9,7 +9,6 @@ name: Journées spéciales et sur-mesure
 eleventyNavigation:
   order: 30
 ---
-
 {% image src="/_images/journees-speciales-et-sur-mesure-avec-logo.webp", alt="Journées spéciales et sur-mesure" %}
 
 ## Ateliers & journées sur-mesure
@@ -34,16 +33,8 @@ _Matériel de super qualité et itinéraire de promenade agréable et adapté à
 
 Le stage est organisé en collaboration avec Helena, qui nous accompagne à la rencontre de notre corps à travers des mouvements de Yin yoga — un yoga doux littéralement accessible à toutes et tous. Nous partageons aussi un voyage sonore et une méditation.
 
-Ton pinceau suit le fil de tes émotions, laissant les pigments de couleur danser avec l’eau sur le papier.
+Une invitation à lâcher-prise de toutes les attentes de "beau", de "bien" ou "d'originalité" pour se concentrer sur ses ressentis, ses émotions et la curiosité de découvrir le jeu des pigments sur le papier. 
 
 [Lien vers les dates (agenda)](/fr/agenda/)
 
-## Activité spéciale enfants et ados « intergénérationnelle »
-
-Tu connais des enfants (à partir de 7 ans) ou des ados qui aiment peindre et tu souhaites leur offrir (et t’offrir!) un moment spécial de créativité en pleine nature ?
-
-Cette Balad’aquarelle en format demi-journée est spécialement conçue pour un moment convivial entre générations. Je prévois maximum 2 kilomètres de marche, entrecoupées de pauses créatives et de moments ludiques.
-
-La journée est axée sur la collaboration entre les adultes et les jeunes.
-
-[Lien vers les dates (agenda)](/fr/agenda/)
+##
