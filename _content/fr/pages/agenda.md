@@ -20,25 +20,7 @@ metadata:
 
 #### 
 
-#### **Trajet de 3 cours à La Hulpe**
-
-**Dates :** 28 novembre - 12 décembre - 23 janvier
-
-**Horaires** : 
-
- Le matin (10h00 – 12h30) : groupe niveau **intermédiaire** (complet)
-
- L'après-midi (14h00 – 16h30) : groupe **débutant/faux débutant** (reste 2 places)
-
-**Lieu** : La Hulpe, dans un atelier
-
-Envie de capturer l'atmosphère d'un village, la lumière d'un paysage ou le charme d'une rue animée dans votre carnet de voyage ? Ce trajet de 3 demi-journées vous permettra de développer votre regard et votre technique dans une ambiance conviviale et stimulante.
-
-Au programme : composition, croquis simplifié, travail des couleurs, lumière et ambiance, pour créer des aquarelles vivantes et expressives. Chaque participant bénéficie d'un accompagnement personnalisé grâce à un **maximum de 8 élèves par groupe**.
-
-PAF pour le trajet de 3 cours : **90€** (matériel non compris, me contacter si vous n’avez pas de matériel)
-
-[Je m'inscris au trajet de 3 cours de novembre 2026 à janvier 2027](https://docs.google.com/forms/d/e/1FAIpQLSfQ4almN_nd3dHmalIu3tTnN9BAg0cKn7qE3JQcYMdRnAjJSA/viewform?usp=header)
+#### 
 
 #### **Samedi 6 février 2027 : Atelier 'spécial débutant'** 
 
@@ -56,7 +38,7 @@ Vous y apprendrez à utiliser le matériel et comprendre les critères de choix 
 
 #### **Samedi 6 mars 2027 : Balad’aquarelle en Forêt de Soignes**
 
-**Horaires** : 10h à 16h30
+**Horaires** : 10h à 16h30 
 
 **Lieu** : Rhode-St-Genèse
 
@@ -94,7 +76,7 @@ Un weekend en résidentiel, au milieu de la nature, qui allie bien-être et aqua
 
 **Lieu** : Louvain-la-Neuve
 
-💶 PAF : 370€ (**tarif early bird : 330€** pour les acomptes payés avant le 1er décembre) 
+💶 PAF : 370€ 
 
 Le prix du stage couvre les prestations pédagogiques, le logement en chambre partagée avec sanitaires en commun et les repas (2 soupers, 2 petits-déjeuners et 2 repas de midi), ainsi que le papier pour l'aquarelle. Vous venez avec votre matériel d'aquarelle (une liste du matériel conseillé vous sera envoyée). 
 
