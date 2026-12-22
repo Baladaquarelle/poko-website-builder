@@ -128,11 +128,11 @@ Si vous êtes débutant.e et que vous n'osez pas vous lancer sans avoir appris q
 
 [Informations et inscriptions pour l'atelier débutant du dimanche 4 juillet 2027](https://forms.gle/WK3H1ruH3zx1L6gz8)
 
-#### **Samedi 10 juillet 2027 : Balad'aquarelle au Bois de Lauzelle**
+#### **Samedi 10 juillet 2027 : Balad'aquarelle en Brabant Wallon**
 
 **Horaires** : 10h à 16h30
 
-**Lieu** : Louvain-la-Neuve
+**Lieu** : à préciser
 
 La journée "classique" : une balade de maximum 6 kilomètres, entrecoupée de pauses "peinture sur le vif" en plein air. Voyez l'onglet "[Journées Balad'aquarelle](https://www.voyage-aquarelle.be/fr/journees-balad-aquarelle/)" pour plus de détails.
 
