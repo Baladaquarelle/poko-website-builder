@@ -56,7 +56,7 @@ Si vous êtes débutant.e et que vous n'osez pas vous lancer sans avoir appris q
 
 **PAF** : 45€, matériel compris - maximum 5 personnes
 
-[Informations et inscriptions pour l'atelier débutant du samedi 6 février 2027](https://forms.gle/APyZm6h8Ek4fifsi7)
+[Informations et inscriptions pour l'atelier débutant du samedi 20 mars 2027](https://forms.gle/APyZm6h8Ek4fifsi7)
 
 #### **Samedi 10 avril 2027 : Balad'aquarelle au Bois de Lauzelle**
 
@@ -68,7 +68,7 @@ La journée "classique" : une balade de maximum 6 kilomètres, entrecoupée de p
 
 **PAF** : 65€ matériel compris / 50€ sans matériel - maximum 8 personnes
 
-[Je m'inscris à la journée Balad'aquarelle.](https://docs.google.com/forms/d/e/1FAIpQLSfSSEYSijCgA0yBFat6xX8k7y4RuaU20dang6j55DAp0WkOTg/viewform?usp=header)
+[Je m'inscris à la journée Balad'aquarelle du 10 avril 2027](https://docs.google.com/forms/d/e/1FAIpQLSfSSEYSijCgA0yBFat6xX8k7y4RuaU20dang6j55DAp0WkOTg/viewform?usp=header)
 
 {% image src="/_images/pub-yourte.webp" %}
 
@@ -84,7 +84,9 @@ Un weekend en résidentiel, au milieu de la nature, qui allie bien-être et aqua
 
 Le prix du stage couvre les prestations pédagogiques, le logement en chambre partagée avec sanitaires en commun et les repas (2 soupers, 2 petits-déjeuners et 2 repas de midi), ainsi que le papier pour l'aquarelle. Vous venez avec votre matériel d'aquarelle (une liste du matériel conseillé vous sera envoyée). 
 
-👥 12 participant·e·s maximum - Le stage est confirmé à partir de 6 personnes inscrites. 
+Bon plan : Si vous vous inscrivez à deux, il y a la possibilité de partager un [petit gîte de charme dans les bois](https://fr.airbnb.be/rooms/31400482?source_impression_id=p3_1798026203_P35wR_S3OQD3sa89) sur la même propriété, à 5’ à pied du lieu du stage, pour un coût supplémentaire de 70€ par personne pour les 2 nuits.
+
+👥 12 participant·e·s maximum  
 
 [Je m'inscris au stage aquarelle et bien-être du 23 au 25 avril 2027](https://forms.gle/Td24MF3UFgKe94k77)
 
@@ -98,7 +100,7 @@ La journée "classique" : une balade de maximum 6 kilomètres, entrecoupée de p
 
 **PAF** : 65€ matériel compris / 50€ sans matériel - maximum 8 personnes
 
-[Je m'inscris à la journée Balad'aquarelle.](https://forms.gle/awuq4bNV4YhoiLgFA)
+[Je m'inscris à la journée Balad'aquarelle du 5 juin 2027](https://docs.google.com/forms/d/e/1FAIpQLScd886ODHm5InLh9O3LzxSkrVtpHL3eGdNRDd_h9BNnI8q9SQ/viewform)
 
 #### **Samedi 26 juin 2027 : Journée aquarelle et Yin yoga&#160;**
 
@@ -138,7 +140,7 @@ La journée "classique" : une balade de maximum 6 kilomètres, entrecoupée de p
 
 **PAF** : 65€ matériel compris / 50€ sans matériel - maximum 8 personnes
 
-[Je m'inscris à la journée Balad'aquarelle.](https://forms.gle/6zVhr4at1QoQjF1M8)
+[Je m'inscris à la journée Balad'aquarelle du 10 juillet 2027](https://forms.gle/6zVhr4at1QoQjF1M8)
 
 {% image src="/_images/autres-opportunites.webp" %}
 
