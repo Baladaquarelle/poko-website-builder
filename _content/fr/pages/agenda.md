@@ -20,7 +20,7 @@ metadata:
 
 #### 
 
-#### **Samedi 6 février 2027 : Atelier 'spécial débutant'** 
+#### **Samedi 6 février 2027 : Atelier 'spécial débutant'** (complet)
 
 **Horaires** : 14h à 16h30
 
@@ -32,7 +32,7 @@ Si vous êtes débutant.e et que vous n'osez pas vous lancer sans avoir appris q
 
 [Renseignements et inscriptions pour l'atelier débutant du samedi 6 février 2027](https://forms.gle/bpga5REKiuARZTHg9)
 
-#### **Samedi 6 mars 2027 : Balad’aquarelle en Forêt de Soignes**
+#### **Samedi 6 mars 2027 : Balad’aquarelle en Forêt de Soignes (complet)**
 
 **Horaires** : 10h à 16h30 
 
